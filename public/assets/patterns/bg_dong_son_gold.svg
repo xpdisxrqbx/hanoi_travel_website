@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 520" fill="none" aria-hidden="true">
+  <g stroke="#D9BE48" stroke-linecap="round" stroke-linejoin="round" opacity="0.88">
+    <!-- Outer Braided Rim & Concentric Sacred Bands -->
+    <circle cx="260" cy="260" r="246" stroke-width="1.1"/>
+    <circle cx="260" cy="260" r="240" stroke-width="0.8" stroke-dasharray="2 4"/>
+    <circle cx="260" cy="260" r="232" stroke-width="1.15"/>
+    <circle cx="260" cy="260" r="218" stroke-width="0.75" stroke-dasharray="5 3 1.5 3"/>
+    <circle cx="260" cy="260" r="204" stroke-width="1.1"/>
+    <circle cx="260" cy="260" r="196" stroke-width="0.7"/>
+    <circle cx="260" cy="260" r="160" stroke-width="1.1"/>
+    <circle cx="260" cy="260" r="152" stroke-width="0.75" stroke-dasharray="3 4"/>
+    <circle cx="260" cy="260" r="126" stroke-width="1.05"/>
+    <circle cx="260" cy="260" r="118" stroke-width="0.7"/>
+    <circle cx="260" cy="260" r="90" stroke-width="1.05"/>
+    <circle cx="260" cy="260" r="82" stroke-width="0.75" stroke-dasharray="2 3"/>
+    <circle cx="260" cy="260" r="52" stroke-width="1.1"/>
+    <circle cx="260" cy="260" r="18" stroke-width="0.9"/>
+
+    <!-- Center 12-Ray Dong Son Solar Star with Interstitial Peacock-Feather Motifs -->
+    <path stroke-width="1.15" d="
+      M260 208 L266 237 L286 215 L277 243 L305 234 L283 254
+      L312 260 L283 266 L305 286 L277 277 L286 305 L266 283
+      L260 312 L254 283 L234 305 L243 277 L215 286 L237 266
+      L208 260 L237 254 L215 234 L243 243 L234 215 L254 237 Z"/>
+    <!-- Fine inner star rays -->
+    <path stroke-width="0.7" d="
+      M260 220 L264 242 M280 225 L270 245 M295 240 L275 251
+      M300 260 L278 260 M295 280 L275 269 M280 295 L270 275
+      M260 300 L260 278 M240 295 L250 275 M225 280 L245 269
+      M220 260 L242 260 M225 240 L245 251 M240 225 L250 245"/>
+    <!-- Interstitial Chevrons around Star -->
+    <path stroke-width="0.75" d="
+      M267 212 L273 224 L279 214 M291 224 L289 237 L299 231
+      M308 247 L296 254 L306 259 M306 273 L296 266 L308 273
+      M299 289 L289 283 L291 296 M279 306 L273 296 L267 308
+      M253 308 L247 296 L241 306 M229 296 L231 283 L221 289
+      M212 273 L224 266 L214 261 M214 247 L224 254 L212 247
+      M221 231 L231 237 L229 224 M241 214 L247 224 L253 212"/>
+
+    <!-- Inner Sawtooth & Dotted-Circle Ring (r=82 to r=118) -->
+    <g stroke-width="0.8">
+      <circle cx="260" cy="156" r="6"/><circle cx="260" cy="156" r="1.5"/>
+      <circle cx="312" cy="170" r="6"/><circle cx="312" cy="170" r="1.5"/>
+      <circle cx="350" cy="208" r="6"/><circle cx="350" cy="208" r="1.5"/>
+      <circle cx="364" cy="260" r="6"/><circle cx="364" cy="260" r="1.5"/>
+      <circle cx="350" cy="312" r="6"/><circle cx="350" cy="312" r="1.5"/>
+      <circle cx="312" cy="350" r="6"/><circle cx="312" cy="350" r="1.5"/>
+      <circle cx="260" cy="364" r="6"/><circle cx="260" cy="364" r="1.5"/>
+      <circle cx="208" cy="350" r="6"/><circle cx="208" cy="350" r="1.5"/>
+      <circle cx="170" cy="312" r="6"/><circle cx="170" cy="312" r="1.5"/>
+      <circle cx="156" cy="260" r="6"/><circle cx="156" cy="260" r="1.5"/>
+      <circle cx="170" cy="208" r="6"/><circle cx="170" cy="208" r="1.5"/>
+      <circle cx="208" cy="170" r="6"/><circle cx="208" cy="170" r="1.5"/>
+      <!-- Connecting tangent spirals -->
+      <path d="M266 156 L306 168 M318 173 L346 202 M353 214 L364 254 M364 266 L353 306 M346 318 L318 346 M306 353 L266 364 M254 364 L214 353 M202 346 L174 318 M167 306 L156 266 M156 254 L167 214 M174 202 L202 174 M214 167 L254 156" stroke-dasharray="2 3"/>
+    </g>
+
+    <!-- Middle Lac Bird Procession Band (6 Detailed Flying Lac Birds, r=160 to r=196) -->
+    <g stroke-width="0.9">
+      <!-- Bird 1 (Top) -->
+      <g transform="rotate(0 260 260)">
+        <path d="M225 83 C242 74 260 72 280 79 C292 75 304 75 314 78 C302 82 292 84 282 86 C272 93 255 95 240 90 L224 94 L232 87 Z"/>
+        <path d="M254 78 C248 64 236 58 220 59 C232 66 240 73 246 81" stroke-width="0.8"/>
+        <path d="M268 79 C264 66 256 61 245 62" stroke-width="0.7"/>
+        <path d="M286 78 C282 71 274 68 265 69" stroke-width="0.7"/>
+        <circle cx="294" cy="80" r="1.4"/>
+      </g>
+      <!-- Bird 2 (60 deg) -->
+      <g transform="rotate(60 260 260)">
+        <path d="M225 83 C242 74 260 72 280 79 C292 75 304 75 314 78 C302 82 292 84 282 86 C272 93 255 95 240 90 L224 94 L232 87 Z"/>
+        <path d="M254 78 C248 64 236 58 220 59 C232 66 240 73 246 81" stroke-width="0.8"/>
+        <path d="M268 79 C264 66 256 61 245 62" stroke-width="0.7"/>
+        <circle cx="294" cy="80" r="1.4"/>
+      </g>
+      <!-- Bird 3 (120 deg) -->
+      <g transform="rotate(120 260 260)">
+        <path d="M225 83 C242 74 260 72 280 79 C292 75 304 75 314 78 C302 82 292 84 282 86 C272 93 255 95 240 90 L224 94 L232 87 Z"/>
+        <path d="M254 78 C248 64 236 58 220 59 C232 66 240 73 246 81" stroke-width="0.8"/>
+        <path d="M268 79 C264 66 256 61 245 62" stroke-width="0.7"/>
+        <circle cx="294" cy="80" r="1.4"/>
+      </g>
+      <!-- Bird 4 (180 deg) -->
+      <g transform="rotate(180 260 260)">
+        <path d="M225 83 C242 74 260 72 280 79 C292 75 304 75 314 78 C302 82 292 84 282 86 C272 93 255 95 240 90 L224 94 L232 87 Z"/>
+        <path d="M254 78 C248 64 236 58 220 59 C232 66 240 73 246 81" stroke-width="0.8"/>
+        <path d="M268 79 C264 66 256 61 245 62" stroke-width="0.7"/>
+        <circle cx="294" cy="80" r="1.4"/>
+      </g>
+      <!-- Bird 5 (240 deg) -->
+      <g transform="rotate(240 260 260)">
+        <path d="M225 83 C242 74 260 72 280 79 C292 75 304 75 314 78 C302 82 292 84 282 86 C272 93 255 95 240 90 L224 94 L232 87 Z"/>
+        <path d="M254 78 C248 64 236 58 220 59 C232 66 240 73 246 81" stroke-width="0.8"/>
+        <path d="M268 79 C264 66 256 61 245 62" stroke-width="0.7"/>
+        <circle cx="294" cy="80" r="1.4"/>
+      </g>
+      <!-- Bird 6 (300 deg) -->
+      <g transform="rotate(300 260 260)">
+        <path d="M225 83 C242 74 260 72 280 79 C292 75 304 75 314 78 C302 82 292 84 282 86 C272 93 255 95 240 90 L224 94 L232 87 Z"/>
+        <path d="M254 78 C248 64 236 58 220 59 C232 66 240 73 246 81" stroke-width="0.8"/>
+        <path d="M268 79 C264 66 256 61 245 62" stroke-width="0.7"/>
+        <circle cx="294" cy="80" r="1.4"/>
+      </g>
+    </g>
+
+    <!-- Outer Geometric Sawtooth Chevron Ring (r=204 to r=232) -->
+    <g stroke-width="0.75">
+      <g transform="rotate(0 260 260)">
+        <path d="M242 54 L251 31 L260 54 L269 31 L278 54"/>
+        <path d="M246 50 L251 38 L256 50 M264 50 L269 38 L274 50"/>
+      </g>
+      <g transform="rotate(30 260 260)"><path d="M242 54 L251 31 L260 54 L269 31 L278 54"/><path d="M246 50 L251 38 L256 50 M264 50 L269 38 L274 50"/></g>
+      <g transform="rotate(60 260 260)"><path d="M242 54 L251 31 L260 54 L269 31 L278 54"/><path d="M246 50 L251 38 L256 50 M264 50 L269 38 L274 50"/></g>
+      <g transform="rotate(90 260 260)"><path d="M242 54 L251 31 L260 54 L269 31 L278 54"/><path d="M246 50 L251 38 L256 50 M264 50 L269 38 L274 50"/></g>
+      <g transform="rotate(120 260 260)"><path d="M242 54 L251 31 L260 54 L269 31 L278 54"/><path d="M246 50 L251 38 L256 50 M264 50 L269 38 L274 50"/></g>
+      <g transform="rotate(150 260 260)"><path d="M242 54 L251 31 L260 54 L269 31 L278 54"/><path d="M246 50 L251 38 L256 50 M264 50 L269 38 L274 50"/></g>
+      <g transform="rotate(180 260 260)"><path d="M242 54 L251 31 L260 54 L269 31 L278 54"/><path d="M246 50 L251 38 L256 50 M264 50 L269 38 L274 50"/></g>
+      <g transform="rotate(210 260 260)"><path d="M242 54 L251 31 L260 54 L269 31 L278 54"/><path d="M246 50 L251 38 L256 50 M264 50 L269 38 L274 50"/></g>
+      <g transform="rotate(240 260 260)"><path d="M242 54 L251 31 L260 54 L269 31 L278 54"/><path d="M246 50 L251 38 L256 50 M264 50 L269 38 L274 50"/></g>
+      <g transform="rotate(270 260 260)"><path d="M242 54 L251 31 L260 54 L269 31 L278 54"/><path d="M246 50 L251 38 L256 50 M264 50 L269 38 L274 50"/></g>
+      <g transform="rotate(300 260 260)"><path d="M242 54 L251 31 L260 54 L269 31 L278 54"/><path d="M246 50 L251 38 L256 50 M264 50 L269 38 L274 50"/></g>
+      <g transform="rotate(330 260 260)"><path d="M242 54 L251 31 L260 54 L269 31 L278 54"/><path d="M246 50 L251 38 L256 50 M264 50 L269 38 L274 50"/></g>
+    </g>
+
+    <!-- Plumed Geometric Cross-Hatch Accents at 45° Axes -->
+    <g stroke-width="0.7" opacity="0.8">
+      <path d="M260 126 V100 M260 394 V420 M126 260 H100 M394 260 H420"/>
+      <path d="M165 165 L146 146 M355 165 L374 146 M165 355 L146 374 M355 355 L374 374"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360" fill="none" aria-hidden="true">
+  <g stroke="#D9BE48" stroke-linecap="round" stroke-linejoin="round" opacity="0.88">
+    <!-- Halo Moon Circle Behind Lotus -->
+    <circle cx="204" cy="134" r="88" stroke-width="0.75" stroke-dasharray="4 6"/>
+    <circle cx="204" cy="134" r="96" stroke-width="0.55" opacity="0.65"/>
+
+    <!-- Seed Pod & Stamen Crown -->
+    <ellipse cx="204" cy="126" rx="16" ry="6" stroke-width="0.9"/>
+    <circle cx="198" cy="125" r="1.3" stroke-width="0.8"/>
+    <circle cx="204" cy="126" r="1.3" stroke-width="0.8"/>
+    <circle cx="210" cy="125" r="1.3" stroke-width="0.8"/>
+    <path d="M188 126 C192 140 216 140 220 126" stroke-width="0.85"/>
+    <path d="M182 122 L180 112 M189 118 L187 107 M196 116 L195 104 M204 115 L204 103 M212 116 L213 104 M219 118 L221 107 M226 122 L228 112" stroke-width="0.65"/>
+
+    <!-- Central Layer Petals with Botanical Vein Striations -->
+    <path stroke-width="1.1" d="M204 42 C180 78 176 124 204 156 C232 124 228 78 204 42 Z"/>
+    <path stroke-width="0.55" d="M204 52 V148 M194 74 C190 98 193 128 201 146 M214 74 C218 98 215 128 207 146"/>
+
+    <!-- Inner Left & Right Petals -->
+    <path stroke-width="1.05" d="M192 152 C156 128 144 88 152 58 C176 76 190 112 195 148"/>
+    <path stroke-width="0.55" d="M158 70 C166 96 177 124 189 144 M150 86 C158 108 170 130 185 146"/>
+    <path stroke-width="1.05" d="M216 152 C252 128 264 88 256 58 C232 76 218 112 213 148"/>
+    <path stroke-width="0.55" d="M250 70 C242 96 231 124 219 144 M258 86 C250 108 238 130 223 146"/>
+
+    <!-- Mid Layer Broad Petals -->
+    <path stroke-width="1.05" d="M184 158 C134 148 106 116 106 84 C138 92 168 118 186 152"/>
+    <path stroke-width="0.55" d="M116 94 C136 112 158 134 179 152 M114 114 C134 128 156 144 178 155"/>
+    <path stroke-width="1.05" d="M224 158 C274 148 302 116 302 84 C270 92 240 118 222 152"/>
+    <path stroke-width="0.55" d="M292 94 C272 112 250 134 229 152 M294 114 C274 128 252 144 230 155"/>
+
+    <!-- Outer Lower Sepal Petals -->
+    <path stroke-width="0.95" d="M178 164 C134 172 96 160 80 138 C114 134 148 144 176 160"/>
+    <path stroke-width="0.95" d="M230 164 C274 172 312 160 328 138 C294 134 260 144 232 160"/>
+    <path stroke-width="0.85" d="M188 166 C194 182 214 182 220 166"/>
+
+    <!-- Main Graceful Curved Stem with Fine Thorns -->
+    <path stroke-width="1.15" d="M204 176 C198 224 196 276 202 334"/>
+    <path stroke-width="0.7" d="M200 208 C196 244 195 284 199 334"/>
+
+    <!-- Detailed Large Unfurling Lotus Pad with Vascular Ribs -->
+    <path stroke-width="1.05" d="M116 254 C72 246 44 216 54 194 C72 184 92 192 104 186 C122 178 148 190 162 218 C156 238 136 256 116 254 Z"/>
+    <path stroke-width="0.65" d="M112 222 L70 202 M112 222 L62 220 M112 222 L84 242 M112 222 L116 248 M112 222 L144 236 M112 222 L148 214 M112 222 L128 194 M112 222 L94 194"/>
+    <circle cx="112" cy="222" r="3" stroke-width="0.75"/>
+    <path stroke-width="1" d="M118 254 C130 282 138 308 142 334"/>
+
+    <!-- Secondary Lotus Bud on Right -->
+    <path stroke-width="1.05" d="M308 176 C294 194 294 220 308 236 C322 220 322 194 308 176 Z"/>
+    <path stroke-width="0.75" d="M300 232 C288 218 286 198 294 184 C300 198 303 216 304 234"/>
+    <path stroke-width="0.75" d="M316 232 C328 218 330 198 322 184 C316 198 313 216 312 234"/>
+    <path stroke-width="1.05" d="M308 236 C302 268 300 300 302 334"/>
+
+    <!-- Unfurling Young Lotus Leaf on Lower Right -->
+    <path stroke-width="0.9" d="M254 270 C244 256 246 242 264 240 C278 238 290 250 284 264 C276 274 262 278 254 270 Z"/>
+    <path stroke-width="0.65" d="M266 258 L254 248 M266 258 L272 246 M266 258 L278 260"/>
+    <path stroke-width="0.9" d="M268 272 C264 294 264 314 266 334"/>
+
+    <!-- Layered Classical Water Ripples & Droplets -->
+    <path stroke-width="0.8" d="M36 308 Q86 296 136 308 T236 308 T336 308"/>
+    <path stroke-width="0.65" stroke-dasharray="6 5" d="M68 324 Q126 314 184 324 T300 324 T372 320"/>
+    <path stroke-width="0.65" d="M98 338 Q166 330 234 338 T344 336"/>
+    <circle cx="88" cy="276" r="2.2" stroke-width="0.7"/>
+    <circle cx="338" cy="278" r="1.8" stroke-width="0.7"/>
+  </g>
+</svg>

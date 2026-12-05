@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 440" fill="none" aria-hidden="true">
+  <g stroke="#D9BE48" stroke-linecap="round" stroke-linejoin="round" opacity="0.88">
+    <!-- Subtle Moon Circle Behind Bamboo -->
+    <circle cx="170" cy="148" r="96" stroke-width="0.65" stroke-dasharray="3 6"/>
+
+    <!-- Primary Culm (Double-Edge Segmented Bamboo Stalk with Nodal Ridges) -->
+    <g stroke-width="1.05">
+      <path d="M174 426 L178 326 M184 426 L188 326"/>
+      <path d="M178 320 L182 224 M188 320 L192 224"/>
+      <path d="M182 218 L186 124 M192 218 L196 124"/>
+      <path d="M186 118 L190 32 M196 118 L200 32"/>
+      <!-- Nodal Double Rings -->
+      <path d="M172 324 Q183 328 194 324 M173 321 Q183 324 193 321"/>
+      <path d="M176 222 Q187 226 198 222 M177 219 Q187 222 197 219"/>
+      <path d="M180 122 Q191 126 202 122 M181 119 Q191 122 201 119"/>
+      <!-- Culm Shading Lines -->
+      <path stroke-width="0.55" d="M179 412 L182 340 M183 308 L186 238 M187 206 L190 138"/>
+    </g>
+
+    <!-- Secondary Slender Culm -->
+    <g stroke-width="0.95">
+      <path d="M236 426 L239 346 M243 426 L246 346"/>
+      <path d="M239 340 L242 254 M246 340 L249 254"/>
+      <path d="M242 248 L245 168 M249 248 L252 168"/>
+      <path d="M245 162 L248 92 M252 162 L255 92"/>
+      <path d="M233 344 Q242 347 251 344 M236 252 Q245 255 254 252 M239 166 Q248 169 257 166"/>
+    </g>
+
+    <!-- Third Background Culm -->
+    <g stroke-width="0.75" opacity="0.72">
+      <path d="M132 426 L134 300 M134 294 L136 184 M136 178 L138 78"/>
+      <path d="M128 297 H140 M130 181 H142"/>
+    </g>
+
+    <!-- Branching Twigs & Layered Bamboo Leaf Clusters with Midribs -->
+    <!-- Cluster 1 (Mid-Left from Main Culm) -->
+    <g>
+      <path stroke-width="0.9" d="M182 222 C164 206 146 196 124 192"/>
+      <path stroke-width="0.95" d="M150 198 C122 178 88 178 58 194 C88 206 122 206 150 198 Z"/>
+      <path stroke-width="0.5" d="M148 198 C120 194 92 192 64 194"/>
+      <path stroke-width="0.95" d="M140 196 C104 202 72 220 50 244 C86 232 118 214 140 196 Z"/>
+      <path stroke-width="0.5" d="M138 197 C106 210 78 226 56 240"/>
+      <path stroke-width="0.9" d="M124 192 C98 168 68 158 38 162 C68 176 96 184 124 192 Z"/>
+      <path stroke-width="0.5" d="M122 191 C96 176 68 166 44 164"/>
+    </g>
+
+    <!-- Cluster 2 (Upper-Left & Upper-Right Canopy) -->
+    <g>
+      <path stroke-width="0.9" d="M188 122 C166 104 140 94 114 90"/>
+      <path stroke-width="0.95" d="M146 96 C116 74 82 70 52 82 C82 96 114 102 146 96 Z"/>
+      <path stroke-width="0.5" d="M144 95 C114 86 84 82 58 82"/>
+      <path stroke-width="0.95" d="M132 94 C102 102 76 118 60 138 C90 126 114 110 132 94 Z"/>
+      <path stroke-width="0.5" d="M130 95 C106 108 84 122 66 134"/>
+
+      <path stroke-width="0.9" d="M196 120 C216 100 238 86 264 82"/>
+      <path stroke-width="0.95" d="M226 94 C252 70 282 62 310 70 C286 88 256 96 226 94 Z"/>
+      <path stroke-width="0.5" d="M228 93 C254 82 280 74 304 72"/>
+      <path stroke-width="0.9" d="M242 88 C266 94 288 106 304 122 C278 114 258 102 242 88 Z"/>
+    </g>
+
+    <!-- Cluster 3 (Right Culm Foliage) -->
+    <g>
+      <path stroke-width="0.85" d="M248 252 C264 236 282 224 302 218"/>
+      <path stroke-width="0.9" d="M270 234 C288 212 304 202 316 202 C308 220 290 232 270 234 Z"/>
+      <path stroke-width="0.9" d="M280 226 C296 232 308 244 314 258 C298 250 286 238 280 226 Z"/>
+      <path stroke-width="0.85" d="M242 166 C220 156 198 156 178 164 C198 172 220 172 242 166 Z"/>
+      <path stroke-width="0.5" d="M240 166 C220 164 200 164 184 164"/>
+    </g>
+
+    <!-- Lower Ground Mist Curves -->
+    <path stroke-width="0.7" stroke-dasharray="5 5" d="M98 416 Q168 408 238 416 T304 414"/>
+  </g>
+</svg>

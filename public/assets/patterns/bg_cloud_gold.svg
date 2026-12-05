@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 240" fill="none" aria-hidden="true">
+  <g stroke="#D9BE48" stroke-linecap="round" stroke-linejoin="round" opacity="0.88">
+    <!-- Primary Ly-Tran Double-Line Auspicious Cloud Scroll -->
+    <path stroke-width="1.15" d="M28 144 H146 C170 144 188 126 188 102 C188 80 170 64 148 68 C130 71 122 88 132 101 C140 111 156 108 158 95 C160 85 150 78 142 84"/>
+    <path stroke-width="0.7" d="M44 152 H152 C178 152 197 131 197 104 C197 76 174 56 147 60 C123 64 114 86 125 104"/>
+
+    <!-- Center Billowing Cloud Crest with Inner Filigree Swirls -->
+    <path stroke-width="1.15" d="M180 120 C196 86 236 74 268 94 C284 62 332 60 352 92 C374 84 402 98 402 122 C402 140 386 152 364 152 H218"/>
+    <path stroke-width="0.7" d="M194 118 C208 92 240 84 266 101 C282 73 324 72 342 99 C362 93 388 104 388 124 C388 136 376 144 360 144 H228"/>
+    <!-- Inner Spiral Curls -->
+    <path stroke-width="0.9" d="M268 94 C262 108 274 120 286 114 C294 110 292 98 282 98"/>
+    <path stroke-width="0.9" d="M352 92 C344 106 354 122 368 118 C377 115 376 103 366 103"/>
+    <path stroke-width="0.8" d="M226 114 C236 104 252 108 250 122 C248 130 238 132 234 126"/>
+
+    <!-- Trailing Silk Wind Ribbons & Secondary Cloud Volutes -->
+    <path stroke-width="1" d="M84 166 H276 C296 166 308 179 302 192 C297 204 281 204 275 194 C271 187 278 180 285 184"/>
+    <path stroke-width="0.65" d="M112 174 H268 C282 174 290 183 288 190"/>
+    <path stroke-width="0.9" d="M312 162 H428 C444 162 454 152 448 142 C444 135 434 137 434 145"/>
+    <path stroke-width="0.7" d="M24 128 C64 128 84 114 112 108 M18 158 C56 158 76 172 104 176" stroke-dasharray="4 5"/>
+
+    <!-- Upper Celestial Wind & Pearl Filigree -->
+    <path stroke-width="0.85" d="M294 48 C322 36 358 38 384 52 C404 62 426 60 448 46"/>
+    <path stroke-width="0.65" d="M308 56 C334 46 362 48 386 60 C404 68 424 68 442 58"/>
+    <circle cx="242" cy="54" r="4" stroke-width="0.75"/>
+    <path stroke-width="0.65" d="M242 44 V38 M242 64 V70 M232 54 H226 M252 54 H258"/>
+    <circle cx="422" cy="82" r="2.5" stroke-width="0.7"/>
+    <circle cx="94" cy="92" r="2.2" stroke-width="0.7"/>
+  </g>
+</svg>

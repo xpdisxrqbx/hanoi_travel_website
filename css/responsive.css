@@ -1,0 +1,376 @@
+/* ==========================================================================
+   HANOI – THE SOUL OF THOUSAND-YEAR-OLD CAPITAL
+   Responsive Breakpoints (Desktop 1440px, Tablet, Mobile)
+   ========================================================================== */
+
+@media (max-width: 1399px) {
+  .sticker-outer-rail {
+    display: none;
+  }
+}
+
+@media (max-width: 1180px) {
+  .tips-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 1120px) {
+  .culture-layout,
+  .culture-story-row,
+  .culture-story-row--reverse,
+  .page-hero__grid,
+  .route-planner-grid,
+  .contact-layout {
+    grid-template-columns: 1fr;
+    gap: var(--space-8);
+  }
+
+  .culture-story-row--reverse .culture-story-row__media,
+  .culture-story-row--reverse .culture-story-row__text {
+    order: initial;
+    justify-self: start;
+  }
+
+  .season-grid,
+  .intro-snapshot-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .intro-lead-band,
+  .intro-pillar-grid,
+  .history-era,
+  .history-spread,
+  .history-spread--reverse {
+    grid-template-columns: 1fr;
+  }
+
+  .intro-essay__item {
+    grid-template-columns: 280px 1fr;
+    gap: var(--space-6);
+  }
+
+  .intro-essay__item--reverse {
+    grid-template-columns: 1fr 280px;
+  }
+
+  .history-spread--reverse .history-spread__media,
+  .history-spread--reverse .history-spread__content {
+    order: initial;
+  }
+}
+
+@media (max-width: 1040px) {
+  .nav-desktop {
+    display: none;
+  }
+
+  .mobile-bar-title {
+    display: inline-block;
+  }
+
+  .menu-toggle {
+    display: inline-flex;
+  }
+
+  .home-hero__content {
+    max-width: 68%;
+  }
+
+  .home-hero__backdrop-right {
+    width: 50%;
+  }
+
+  .intro-prose-columns {
+    grid-template-columns: 1fr;
+    gap: var(--space-4);
+  }
+
+  .card-grid,
+  .card-grid--two,
+  .cuisine-photo-trio {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .tips-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 900px) {
+  .sticker-knot-hang {
+    display: none;
+  }
+
+  .tip-ledger-row {
+    grid-template-columns: 44px 1fr;
+    gap: var(--space-3);
+  }
+
+  .tip-ledger-row__action {
+    grid-column: 2;
+    justify-self: start;
+  }
+
+  .cuisine-feature-row,
+  .cuisine-feature-row--reverse {
+    grid-template-columns: 1fr;
+    gap: var(--space-5);
+  }
+
+  .cuisine-feature-row--reverse .cuisine-feature-row__media,
+  .cuisine-feature-row--reverse .cuisine-feature-row__text {
+    order: initial;
+  }
+
+  .cuisine-feature-row {
+    padding: var(--space-5);
+  }
+
+  .cuisine-feature-row__specs {
+    grid-template-columns: 1fr;
+    gap: var(--space-2);
+  }
+
+  .journal-timeline::before {
+    left: 17px;
+    transform: none;
+  }
+
+  .journal-stop {
+    grid-template-columns: 36px 1fr;
+    gap: var(--space-4);
+  }
+
+  .journal-stop__node {
+    grid-column: 1;
+    grid-row: 1;
+    width: 32px;
+    height: 32px;
+    font-size: 0.85rem;
+  }
+
+  .journal-stop--left .journal-stop__entry,
+  .journal-stop--right .journal-stop__entry {
+    grid-column: 2;
+    grid-row: 1;
+    padding: var(--space-5);
+  }
+
+  .journal-stop--left .journal-stop__photo,
+  .journal-stop--right .journal-stop__photo {
+    grid-column: 2;
+    grid-row: 2;
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
+
+@media (max-width: 767px) {
+  :root {
+    --header-height: 60px;
+  }
+
+  .section,
+  .home-hero,
+  .page-hero,
+  .history-hero {
+    padding-block: var(--space-12);
+  }
+
+  .home-hero {
+    min-height: auto;
+  }
+
+  .home-hero__backdrop-right {
+    position: relative;
+    width: 100%;
+    height: 260px;
+    margin-top: var(--space-6);
+    border-radius: 0;
+  }
+
+  .home-hero__backdrop-right img {
+    object-position: right center;
+    -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 28%, #000 100%);
+    mask-image: linear-gradient(180deg, transparent 0%, #000 28%, #000 100%);
+  }
+
+  .home-hero__backdrop-right::after {
+    background: linear-gradient(180deg, var(--surface-canvas) 0%, rgba(253, 251, 246, 0) 42%);
+  }
+
+  .home-hero {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .home-hero__content {
+    max-width: 100%;
+  }
+
+  .page-hero__backdrop-right,
+  .page-hero__backdrop-right--flag {
+    position: relative;
+    top: auto;
+    right: auto;
+    bottom: auto;
+    width: 100%;
+    height: 240px;
+    margin-top: var(--space-6);
+  }
+
+  .page-hero__backdrop-right img,
+  .page-hero__backdrop-right--flag img {
+    object-position: right center;
+    -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 28%, #000 100%);
+    mask-image: linear-gradient(180deg, transparent 0%, #000 28%, #000 100%);
+  }
+
+  .page-hero__backdrop-right::after,
+  .page-hero__backdrop-right--flag::after {
+    background: linear-gradient(180deg, var(--color-warm-ivory) 0%, rgba(253, 251, 246, 0) 44%);
+  }
+
+  .history-hero--with-backdrop {
+    min-height: auto;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .history-hero__backdrop-right {
+    position: relative;
+    top: auto;
+    right: auto;
+    bottom: auto;
+    width: 100%;
+    height: 240px;
+    margin-top: var(--space-6);
+  }
+
+  .history-hero__backdrop-right img {
+    -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 28%, #000 100%);
+    mask-image: linear-gradient(180deg, transparent 0%, #000 28%, #000 100%);
+  }
+
+  .history-hero__backdrop-right::after {
+    background: linear-gradient(180deg, #6B172C 0%, rgba(107, 23, 44, 0) 44%);
+  }
+
+  .sticker-medallion-blue {
+    width: 56px;
+    opacity: 0.72;
+  }
+
+  .map-decor-tree {
+    display: none;
+  }
+
+  .intro-carousel__viewport {
+    aspect-ratio: 16 / 10;
+    min-height: 240px;
+  }
+
+  .intro-pillar-card,
+  .intro-essay__item,
+  .intro-essay__item--reverse {
+    grid-template-columns: 1fr;
+  }
+
+  .intro-essay__item--reverse .intro-thumb,
+  .intro-essay__item--reverse .intro-essay__prose {
+    order: initial;
+  }
+
+  .journal-day__header {
+    grid-template-columns: 1fr;
+    gap: var(--space-3);
+  }
+
+  .journal-note-item {
+    grid-template-columns: 1fr;
+    gap: 0.15rem;
+  }
+
+  .journal-day-closing {
+    padding: var(--space-5);
+  }
+
+  .history-spread {
+    padding: var(--space-6);
+    gap: var(--space-6);
+  }
+
+  .history-spread__facts {
+    grid-template-columns: 1fr;
+    gap: var(--space-3);
+  }
+
+  .history-seal-row {
+    grid-template-columns: 1fr;
+    gap: var(--space-1);
+  }
+
+  .inline-ornament-img {
+    height: 88px;
+  }
+
+  .inline-ornament-img--large {
+    height: 118px;
+  }
+
+  .inline-ornament-img--compact {
+    height: 62px;
+  }
+
+  .hanoi-leaflet-map {
+    height: 360px;
+  }
+
+  .container {
+    padding-inline: var(--space-4);
+  }
+
+  .card-grid,
+  .card-grid--two,
+  .cuisine-photo-trio,
+  .cuisine-menu-grid,
+  .footer-grid,
+  .editorial-modal__meta-grid,
+  .editorial-modal__plaque,
+  .page-hero__stats,
+  .tips-grid,
+  .season-grid,
+  .intro-snapshot-strip,
+  .form-grid-two {
+    grid-template-columns: 1fr;
+  }
+
+  .search-input {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .editorial-modal__dialog,
+  .editorial-form {
+    padding: var(--space-6);
+  }
+
+  .bg-motif {
+    opacity: 0.28;
+    transform: scale(0.72);
+  }
+
+  .frame-sticker {
+    display: none;
+  }
+
+  .back-to-top {
+    right: var(--space-4);
+    bottom: var(--space-4);
+  }
+}
